@@ -5,7 +5,8 @@ import random
 
 class Soldier:
     def __init__(self, health, strength):
-        # your code here
+        self.health = health
+        self.strenght = strenght
     
     def attack(self):
         # your code here
